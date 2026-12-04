@@ -1,11 +1,12 @@
 {
   "meta": {
-    "title": "Websites for local businesses | Atomic IT (Lublin)",
-    "description": "Get a site that wins calls and enquiries — not just a pretty page. Clear price before we start. Message us for a free 20-minute chat."
+    "title": "Websites for small businesses | Atomic IT (Lublin)",
+    "description": "Websites that bring phone calls and enquiries from customers. Fixed price agreed before we start. Book a free 20-minute call."
   },
   "nav": {
+    "showcase": "Case studies",
     "process": "How we work",
-    "pricing": "Pricing",
+    "pricing": "Investment",
     "work": "After launch",
     "contact": "Contact",
     "quote": "Ask for a quote",
@@ -16,24 +17,24 @@
     "cookies": "Cookies"
   },
   "whatsapp": {
-    "prefill": "Hi, I’m interested in a website for a local business."
+    "prefill": "Hi, I’m interested in a website for a small business."
   },
   "sticky": {
     "aria": "Quick contact",
     "whatsapp": "WhatsApp"
   },
   "hero": {
-    "badge": "Local business websites · clear price up front",
+    "badge": "Websites for small businesses · clear price up front",
     "titleLine1": "A site that",
-    "titleLine2": "wins enquiries.",
-    "lead": "Built for clinics, salons, and neighbourhood services. One person from first chat to launch — you know the price before work begins.",
-    "ctaSecondary": "Message on WhatsApp",
-    "ctaHint": "Free chat · no strings",
-    "formTitle": "Free quote · 20 min",
+    "titleLine2": "wins enquiries",
+    "lead": "Built for clinics, salons, and service businesses. One person handles your project from first call to launch.",
+    "ctaSecondary": "WhatsApp",
+    "ctaHint": "Free chat · no obligation",
+    "formTitle": "Free 20-minute call",
     "pills": {
       "a": "Same-day reply",
-      "b": "Price before we start",
-      "c": "Plain language"
+      "b": "Fixed price up front",
+      "c": "No jargon"
     }
   },
   "facts": {
@@ -41,35 +42,168 @@
     "items": {
       "a": "Based in Lublin",
       "b": "Same-day reply",
-      "c": "Price before we start",
-      "d": "Limited company — details in the footer"
+      "c": "Quote before any work",
+      "d": "Registered Ltd. · details in the footer"
+    }
+  },
+  "atomic": {
+    "scrollPrompt": "Scroll to break the atom down into elementary parts",
+    "stages": {
+      "s0": "Atom",
+      "s1": "Orbits",
+      "s2": "Nucleus",
+      "s3": "Quarks",
+      "s4": "Synthesis"
+    },
+    "quarks": {
+      "titleLead": "What a website needs",
+      "titleRest": "to bring",
+      "titleAccent": "phone calls.",
+      "lead": "For clinics, salons, workshops, and offices, three things do the actual work.",
+      "items": {
+        "up": {
+          "title": "Phone and directions in one tap",
+          "text": "Customers visit on their phones. They immediately see your phone number, prices, and map directions."
+        },
+        "down": {
+          "title": "You edit prices yourself",
+          "text": "You change prices, opening hours, and photos yourself in a simple panel without calling a developer."
+        },
+        "strange": {
+          "title": "Connected with Google Maps",
+          "text": "We link your site with your Google profile so people searching in your area find your door first."
+        }
+      }
+    }
+  },
+  "showcase": {
+    "title": "Our work in practice.",
+    "lead": "From a community platform to fast sites for service businesses, here is what we have built.",
+    "deliverablesLabel": "What we delivered",
+    "cta": "Ask about a similar project",
+    "items": {
+      "clinic": {
+        "index": "01",
+        "sector": "WontWait",
+        "timeline": "Poland & United Kingdom",
+        "title": "WontWait",
+        "domain": "staging.wontwait.app",
+        "summary": "A neighborhood platform for everyday help, giving away unused items, and hiring nearby services across Poland and the UK. Users post on a live map of their area, talk via built-in chat, and settle jobs online.",
+        "metricValue": "PL & UK",
+        "metricLabel": "two countries served on a shared live map",
+        "speedValue": "Real-time",
+        "speedLabel": "instant alerts, user chat, and online payments",
+        "pingApp": "WontWait · Nearby",
+        "pingText": "New help request 400 m away · London",
+        "tags": {
+          "a": "Live neighborhood map with requests and service listings",
+          "b": "Built-in messenger, trust ratings, and account verification",
+          "c": "Bilingual setup with Stripe payments in PLN and GBP"
+        }
+      },
+      "selekt": {
+        "index": "02",
+        "sector": "Selekt",
+        "timeline": "E-commerce · hunting & shooting",
+        "title": "Selekt Store",
+        "domain": "sklepselekt.pl",
+        "summary": "An online shop for hunting apparel, optics, and accessories. Shoppers see seasonal arrivals immediately, browse by category, and buy field-ready gear without digging through PDF catalogs.",
+        "metricValue": "NEW",
+        "metricLabel": "clear new-arrival and promo markers in the product grid",
+        "speedValue": "Fast",
+        "speedLabel": "from category to cart on phone and desktop",
+        "pingApp": "Selekt · Shop",
+        "pingText": "Added to cart: Deerhunter — new collection",
+        "tags": {
+          "a": "Categories for apparel, optics, safety, and accessories",
+          "b": "Seasonal brand heroes with a clear “Check” CTA",
+          "c": "Search and cart always reachable in the header"
+        }
+      },
+      "move3d": {
+        "index": "03",
+        "sector": "3Dmove",
+        "timeline": "E-commerce · filaments & 3D print",
+        "title": "3Dmove Store",
+        "domain": "sklep.3dmove.pl",
+        "summary": "An online shop for technical filaments, CF composites, and 3D printing services. Customers quickly find the right material for a prototype or short run, add it to cart, and checkout without friction.",
+        "metricValue": "CF",
+        "metricLabel": "full carbon-fiber composite line: PPS-CF, PPA-CF, PA6-CF",
+        "speedValue": "1 tap",
+        "speedLabel": "from product card to cart on phone and desktop",
+        "pingApp": "3Dmove · Shop",
+        "pingText": "Added to cart: Filament PPS-CF 1 kg",
+        "tags": {
+          "a": "Catalog from PLA/PETG to high-temp CF composites",
+          "b": "Clear color variants with fast add-to-cart actions",
+          "c": "On-demand print services alongside material sales"
+        }
+      },
+      "cvportfolio": {
+        "index": "04",
+        "sector": "CV Portfolio",
+        "timeline": "SaaS · portfolio & CV templates",
+        "title": "CV Portfolio",
+        "domain": "cv-portfolio.com",
+        "summary": "A platform of editable online portfolio templates and live CVs. Same editor, different layouts — from Minimal to Classic and Bold — ready to publish without writing code.",
+        "metricValue": "3+",
+        "metricLabel": "ready layouts: Minimal, Classic, and Bold in one editor",
+        "speedValue": "Edit",
+        "speedLabel": "from template to live portfolio in a few clicks",
+        "pingApp": "CV Portfolio · Templates",
+        "pingText": "Opened template edit: Minimal — Sophie Clarke",
+        "tags": {
+          "a": "Portfolio and CV templates sharing one editor",
+          "b": "Minimal, Classic, and Bold layouts for different roles",
+          "c": "Fast start: sign up and edit the chosen template"
+        }
+      },
+      "nucleify": {
+        "index": "05",
+        "sector": "Nucleify",
+        "timeline": "SaaS product · CLI & playground",
+        "title": "Nucleify",
+        "domain": "nucleify.io",
+        "summary": "A migration tool that moves an existing app to a different framework without rewriting it from scratch. The CLI converts Next, Nuxt, Vue, React, Astro, Svelte, and Solid apps as-is.",
+        "metricValue": "7+",
+        "metricLabel": "frameworks from one emit / convert module",
+        "speedValue": "1 command",
+        "speedLabel": "nuc emit convert — whole-product migrate as-is",
+        "pingApp": "Nucleify · CLI",
+        "pingText": "nuc emit convert web --target=next --path=./app",
+        "tags": {
+          "a": "Migrate an existing app without rewriting to *.nuc.tsx first",
+          "b": "Shared design tokens with idiomatic host framework emit",
+          "c": "Playground and CLI for portable UI checks and product convert"
+        }
+      }
     }
   },
   "trusted": {
     "label": "Who it’s for",
     "title": "For businesses people walk into.",
-    "lead": "Clinic, salon, workshop, law firm, shop, hospitality — if customers come to you, we build the website around that.",
-    "note": "Case studies coming soon — or message us and we’ll show a similar layout.",
+    "lead": "Clinics, salons, workshops, law firms, shops, restaurants. If customers come to your door, we build the website around them.",
+    "note": "Message us and we will show you a layout for your trade.",
     "items": {
       "a": {
         "name": "Clinics",
-        "hint": "Doctors, dentists, therapists"
+        "hint": "Doctors, dentists, physiotherapists"
       },
       "b": {
         "name": "Salons",
-        "hint": "Beauty, hair, wellness"
+        "hint": "Beauty, hair, massage studios"
       },
       "c": {
         "name": "Workshops",
-        "hint": "Crafts, repairs, makers"
+        "hint": "Mechanics, detailing, skilled trades"
       },
       "d": {
         "name": "Law firms",
-        "hint": "Solicitors and advisors"
+        "hint": "Solicitors, tax advisors, accountants"
       },
       "e": {
-        "name": "Local services",
-        "hint": "Trades and neighborhood shops"
+        "name": "Service businesses",
+        "hint": "Installers, cleaners, event services"
       },
       "f": {
         "name": "Restaurants",
@@ -80,212 +214,209 @@
   "problem": {
     "eyebrow": "The problem",
     "title": "A website thrown together on the side won’t sell.",
-    "lead": "It’s rushed, looks cheap, and nobody owns the follow-ups. You don’t need another pitch — you need someone who owns the whole job.",
+    "lead": "It gets rushed, looks cheap, and nobody handles updates. Instead of more sales talk, you need one person who owns the whole job.",
     "beforeLabel": "The usual way",
     "afterLabel": "Atomic IT",
-    "badTitle": "You’re stuck with the mess",
-    "goodTitle": "You get a working result",
-    "beforeCaption": "Too many people, a fuzzy price, and a site that never sells.",
-    "afterCaption": "One contact, price agreed before we start, a site that brings enquiries.",
-    "pricingLink": "See ballpark pricing",
+    "badTitle": "You are left with the mess",
+    "goodTitle": "You get a working website",
+    "beforeCaption": "Multiple subcontractors, a vague price, and a page that brings zero calls.",
+    "afterCaption": "One point of contact, a clear plan agreed up front, and a site that brings enquiries.",
+    "pricingLink": "See indicative investment",
     "bridge": "VS",
     "bad": {
-      "a": "Nobody owns the whole thing — blame gets passed around",
-      "b": "“We’ll see” pricing and extras that never stop",
-      "c": "Updates drag for weeks — you never know what’s happening",
-      "d": "After launch you’re alone with a cheap, dead website"
+      "a": "Nobody owns the whole project, so everyone blames someone else",
+      "b": "Vague pricing at the start and extra fees for every small change",
+      "c": "Edits sit untouched for weeks with no update",
+      "d": "After launch you are stuck with a page you cannot edit yourself"
     },
     "good": {
-      "a": "One person runs it from first chat to launch",
-      "b": "Price agreed before we start — details below",
-      "c": "You see progress and talk in plain English",
-      "d": "We stay after launch: quick changes, a site that works"
+      "a": "One person runs the project from first call to launch",
+      "b": "Fixed price agreed before we write a line of code",
+      "c": "You see live progress and talk in plain English",
+      "d": "We stay available after launch whenever you need changes"
     }
   },
   "steps": {
     "eyebrow": "How we work",
-    "title": "From first message to a live site.",
-    "lead": "Three steps. Clear price up front. No dragging it out.",
-    "ctaHint": "Free quote. No obligation.",
+    "titleLead": "From first message",
+    "titleRest": "to a",
+    "titleAccent": "live site.",
+    "lead": "Three steps, a quote before we start, and a set launch date.",
+    "ctaHint": "Free quote, no obligation.",
     "items": {
       "talk": {
         "step": "01",
         "time": "about 20 minutes",
         "title": "We talk",
-        "text": "A short chat about your business. Then a clear quote — no pressure."
+        "text": "You tell us what your business does and what kind of customers you want. We send a fixed quote right after."
       },
       "build": {
         "step": "02",
-        "time": "usually 2–4 weeks",
+        "time": "2–4 weeks",
         "title": "We build",
-        "text": "Design, copy, and code in one place. You see progress as we go."
+        "text": "We write the copy, design the layout, and build the site. You can check the live working version as we go."
       },
       "live": {
         "step": "03",
         "time": "launch + support",
         "title": "We launch",
-        "text": "We go live calmly. We stay afterwards — updates don’t sit for months."
+        "text": "We connect your domain, set up Google Maps, and show you how to edit text and prices in the panel."
       }
     }
   },
   "pricing": {
-    "eyebrow": "Pricing",
-    "title": "What does it cost?",
-    "lead": "Ballpark figures to start. You get an exact quote after a short call — before any work begins.",
+    "eyebrow": "Investment",
+    "title": "What is the investment?",
+    "lead": "Here are the starting investment ranges. You get an exact, fixed figure after a 20-minute call, before any work begins.",
     "net": "net",
-    "note": "Approximate amounts. Final quote after a 20-minute call — always before we start.",
+    "note": "Indicative ranges. You receive the final investment figure after a 20-minute call, always before we start.",
     "cta": "Ask for a quote",
-    "ctaAlt": "Or write below",
+    "ctaAlt": "Or send a message below",
     "cmsBadge": "CMS",
-    "faqTitle": "Quick price FAQ",
+    "faqTitle": "Questions about the investment",
     "packages": {
       "landing": {
         "label": "Start",
-        "name": "One-pager",
-        "cta": "Ask about a one-pager",
-        "price": "from PLN 2,900",
-        "for": "A fast launch: a site that starts winning calls and messages — without calling a developer for every small change.",
+        "name": "Business site",
+        "cta": "Ask about a business site",
+        "price": "from $1,000",
+        "for": "A clean multi-page website built to collect phone calls and enquiries. You can change all text, photos, and prices yourself in the panel.",
         "items": {
-          "a": "1–3 phone-first pages: offer, trust, contact",
-          "b": "Form, WhatsApp and map — tap and they call",
-          "c": "CMS so you edit copy, photos and contact details yourself",
-          "d": "Launch + basic SEO (Google and Maps)",
-          "e": "Short training — edit without the jargon"
+          "a": "3–5 phone-first pages: home, services, about, contact",
+          "b": "Contact form, WhatsApp button, and map directions",
+          "c": "CMS panel so you can edit copy, photos, and contact details yourself",
+          "d": "Domain launch and Google Maps setup",
+          "e": "Short training on how to use the editing panel"
         }
       },
       "company": {
         "label": "Most chosen",
-        "name": "Business site",
-        "cta": "Ask about a business site",
-        "price": "from PLN 5,900",
-        "for": "A full site built for enquiries: clear offer, trust, and a panel where you update content without an agency for every tweak.",
+        "name": "Advanced site",
+        "cta": "Ask about an advanced site",
+        "price": "from $2,000",
+        "for": "An expanded website with dedicated service pages, custom sections or integrations, copy written for your customers, and an easy editing panel.",
         "items": {
-          "a": "Several pages: offer, about, services, contact",
-          "b": "Copy written for your customers (agreed scope)",
-          "c": "CMS to edit content, prices, hours and photos",
-          "d": "Forms, contact paths and Google-friendly layout",
-          "e": "Post-launch care + panel training"
+          "a": "Dedicated pages for services, about us, price list, work, and contact",
+          "b": "Copy written for your customers based on our call",
+          "c": "CMS panel to edit services, prices, opening hours, and photos",
+          "d": "Contact forms and page structure prepared for Google search",
+          "e": "Post-launch technical support and panel training"
         }
       }
     },
     "faq": {
       "a": {
-        "q": "Can the price change mid-project?",
-        "a": "Only if you change the scope — and we say so before you pay anything extra."
+        "q": "Can the investment go up during the project?",
+        "a": "Only if you decide to add new pages or features mid-project, and we always agree on the investment before we do the extra work."
       },
       "b": {
-        "q": "What’s included?",
-        "a": "Design, copy in the agreed scope, build, a CMS to edit content, launch, and a short panel handover."
+        "q": "What is included in the investment?",
+        "a": "Design, copywriting in the agreed scope, coding, the CMS panel, domain launch, and a short handover training."
       },
       "c": {
-        "q": "What’s not included?",
-        "a": "Ad campaigns, e-commerce, apps, or months of book-length copywriting."
+        "q": "What is not included?",
+        "a": "Paid Google Ads budgets, online stores, or custom web applications."
       }
     }
   },
   "work": {
     "eyebrow": "After launch",
-    "title": "Your site should ring. Not just sit online.",
-    "lead": "Goal: someone nearby finds you on their phone and leaves a real enquiry — not an empty “visit”.",
-    "note": "We publish case studies when a client agrees. Below is how the site should work from day one.",
+    "title": "Your website should bring phone calls and bookings.",
+    "lead": "A customer opens your page on their phone, checks your services in seconds, and gets in touch.",
+    "note": "Here is how a customer moves through your site from day one after launch.",
     "beats": {
       "a": {
         "step": "01",
-        "title": "They find you",
-        "text": "On Google, on maps, from a referral. They arrive on a phone, not a desk."
+        "title": "They open it on a phone",
+        "text": "They find you on Google search, Google Maps, or through a recommendation."
       },
       "b": {
         "step": "02",
-        "title": "They get it immediately",
-        "text": "Who you are, what you do, whether to trust you. No maze, no guessing."
+        "title": "They see the specifics right away",
+        "text": "They check your services, price ranges, photos, and address without digging through a maze of menus."
       },
       "c": {
         "step": "03",
-        "title": "They leave a lead",
-        "text": "They call, message, or book. You get something real - not empty “visits”."
+        "title": "They call or message you",
+        "text": "They tap your phone number, send a WhatsApp message, or book a slot through the form."
       }
     },
     "phone": {
       "hint": "On your phone",
-      "example": "Example — how the day after launch can look",
+      "example": "The day after launch",
       "time": "12:41",
       "date": "This afternoon"
     },
     "pings": {
       "call": {
         "app": "Phone",
-        "title": "Call from Maps",
-        "text": "A client just tapped “Call now”."
+        "title": "Call from Google Maps",
+        "text": "A client tapped “Call now”."
       },
       "chat": {
         "app": "WhatsApp",
         "title": "New message",
-        "text": "“Any chance I can come in tomorrow?”"
+        "text": "“Hi, do you have an open slot tomorrow?”"
       },
       "book": {
         "app": "Calendar",
         "title": "New booking",
-        "text": "Thursday · 10:00 - from the site."
+        "text": "Thursday · 10:00 · booked via the website."
       }
     }
   },
   "fit": {
     "eyebrow": "Heads up",
-    "title": "Not for everyone. And that’s fine.",
-    "lead": "It works best with trust and short decisions. Better to know that upfront.",
+    "titleLead": "Let’s check if",
+    "titleRest": "we are a",
+    "titleAccent": "good fit.",
+    "lead": "Projects go smoothly when both sides respect each other’s time. It is better to check that before we start.",
     "noBadge": "No",
     "yesBadge": "Yes",
-    "noTitle": "Probably not if",
-    "yesTitle": "We’ll get along if",
+    "noTitle": "We won’t be a fit if",
+    "yesTitle": "We’ll work well together if",
     "no": {
-      "a": "You want miracles for token money",
-      "b": "You don’t have 20 minutes for decisions",
-      "c": "You want to steer every pixel for months"
+      "a": "You are looking for the cheapest possible page for a few hundred dollars",
+      "b": "You don’t have 20 minutes to talk about your business",
+      "c": "You want to micromanage every pixel for months"
     },
     "yes": {
-      "a": "You know what you do and who you serve",
-      "b": "You want a site that builds trust",
-      "c": "You hand over the “how” and judge the result"
+      "a": "You know what services you sell and who your customers are",
+      "b": "You want a reliable website that earns customer trust",
+      "c": "You let us handle the technical side and judge the final result"
     }
   },
   "cta": {
     "eyebrow": "Next step",
-    "title": "Book a free 20-minute chat.",
-    "lead": "We’ll talk about your business and what the site should do. If we’re a fit, you get a quote. If not, you’ll hear that straight.",
-    "points": {
-      "a": { "title": "Same-day reply", "text": "You’re not stuck in a queue" },
-      "b": { "title": "No pressure", "text": "The chat costs nothing" },
-      "c": {
-        "title": "You talk to a real person",
-        "text": "Not a call centre"
-      }
-    },
+    "titleLead": "Book a free",
+    "titleAccent": "20-minute call.",
+    "lead": "We will talk about your business and what the website needs to do. If we can help, you will get an exact quote. If not, we will tell you straight.",
     "whatsapp": "Message on WhatsApp",
-    "whatsappHint": "We usually reply the same day.",
-    "pricingLink": "See ballpark pricing",
+    "whatsappHint": "We usually reply within a few hours.",
+    "pricingLink": "See indicative investment",
     "dialogClose": "Close",
-    "or": "or send a short message",
+    "or": "Send a short message",
     "form": {
       "email": "Email",
-      "siteType": "Website type",
+      "siteType": "What do you need?",
       "siteTypePlaceholder": "Choose an option",
-      "context": "Industry or city (optional)",
-      "contextPlaceholder": "e.g. clinic · Lublin",
+      "context": "Industry and city (optional)",
+      "contextPlaceholder": "e.g. dental clinic, Lublin",
       "types": {
-        "company": "Business website",
-        "landing": "Simple one-pager",
-        "refresh": "Refresh an existing site",
-        "help": "I don’t know / I need help"
+        "company": "Advanced website",
+        "landing": "Business website",
+        "refresh": "Redesign an existing site",
+        "help": "Not sure yet, I need advice"
       },
       "submit": "Send message",
       "sending": "Sending…",
-      "success": "Thanks! Message sent — we’ll get back to you.",
-      "error": "Enter a valid email and choose a website type.",
-      "failed": "Couldn’t send. Try again or message us on WhatsApp."
+      "success": "Thanks! We got your message and will reply today or tomorrow morning.",
+      "error": "Enter a valid email address and choose a website type.",
+      "failed": "Could not send the form. Try again or message us on WhatsApp."
     }
   },
   "footer": {
-    "tagline": "Websites that bring enquiries — without the tech chaos.",
+    "tagline": "We design and build websites for small businesses.",
     "navLabel": "Footer navigation",
     "navHeading": "On this page",
     "contactHeading": "Contact",
@@ -341,7 +472,7 @@
         "paragraphs": [
           "You have the right of access, rectification, erasure, restriction, portability, and objection to processing based on legitimate interest.",
           "You may withdraw consent at any time without affecting the lawfulness of processing before withdrawal.",
-          "You may lodge a complaint with the Polish DPA (UODO) or your local supervisory authority."
+          "You may lodge a complaint with the Polish DPA (UODO) or your national supervisory authority."
         ]
       },
       "contact": {
@@ -392,7 +523,7 @@
         "title": "3. Managing consent",
         "paragraphs": [
           "On your first visit we show a banner. You can accept all cookies or stick to necessary ones.",
-          "You can also change your choice on this page or clear local site data (localStorage) for atomic-it.site."
+          "You can also change your choice on this page or clear the site data stored in your browser (localStorage) for atomic-it.site."
         ]
       },
       "third": {

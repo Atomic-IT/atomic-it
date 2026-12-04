@@ -2,7 +2,7 @@
 const { t, locale } = useI18n()
 
 const siteUrl = 'https://atomic-it.site'
-const ogImage = `${siteUrl}/images/og.jpg`
+const ogImage = `${siteUrl}/images/og-image.png`
 
 useSeoMeta({
   title: () => t('meta.title'),
@@ -53,31 +53,33 @@ useHead(() => ({
 </script>
 
 <template>
-  <div class="landing">
-    <Header />
-    <main>
-      <Hero />
-      <Facts />
-      <Trusted />
-      <Problem />
-      <Pricing />
-      <Steps />
-      <Work />
-      <Fit />
-      <Cta />
+  <div class="atomic-page">
+    <AtomCanvas />
+    <MinimalHud />
+    <main class="atomic-main">
+      <StageHero />
+      <Spacing size="xl" />
+      <StageOrbits />
+      <Spacing size="xl" />
+      <StageNucleus />
+      <Spacing size="xl" />
+      <StageQuarks />
+      <Spacing size="xl" />
+      <StageSynthesis />
     </main>
-    <Footer />
-    <StickyCta />
   </div>
 </template>
 
 <style lang="scss" scoped>
-.landing {
+.atomic-page {
+  position: relative;
   min-height: 100vh;
   overflow-x: clip;
+  background: $void;
+}
 
-  @media (width < 768px) {
-    padding-bottom: 4.75rem;
-  }
+.atomic-main {
+  position: relative;
+  z-index: 1;
 }
 </style>

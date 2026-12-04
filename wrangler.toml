@@ -5,8 +5,8 @@ compatibility_flags = ["nodejs_compat"]
 account_id = "7c5285307cec0088f9f25c2388e5558e"
 
 routes = [
-  "atomic-it.site/*",
-  "www.atomic-it.site/*"
+  { pattern = "atomic-it.site/*", zone_name = "atomic-it.site" },
+  { pattern = "www.atomic-it.site/*", zone_name = "atomic-it.site" },
 ]
 
 [assets]

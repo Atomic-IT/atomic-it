@@ -1,12 +1,34 @@
 <script setup lang="ts">
+import { animate } from 'animejs'
+
 const localePath = useLocalePath()
 const { consent, hydrate, acceptAll, acceptNecessary } = useCookieConsent()
 const bannerRef = ref<HTMLElement | null>(null)
 let resizeObserver: ResizeObserver | null = null
+let enterAnim: ReturnType<typeof animate> | null = null
 
 onMounted(() => hydrate())
 
 const visible = computed(() => !consent.value.decided)
+
+async function playEnter() {
+  await nextTick()
+  if (
+    !bannerRef.value ||
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  ) {
+    return
+  }
+
+  enterAnim?.revert()
+  enterAnim = animate(bannerRef.value, {
+    opacity: [0, 1],
+    translateY: [18, 0],
+    duration: 900,
+    delay: 280,
+    ease: 'outExpo',
+  })
+}
 
 function clearOffset() {
   if (!import.meta.client) return
@@ -30,25 +52,30 @@ watch(visible, async (isVisible) => {
   if (!isVisible) {
     resizeObserver?.disconnect()
     clearOffset()
+    enterAnim?.revert()
+    enterAnim = null
     return
   }
 
   await nextTick()
   syncOffset()
+  await playEnter()
   if (bannerRef.value && 'ResizeObserver' in window) {
     resizeObserver = new ResizeObserver(() => syncOffset())
     resizeObserver.observe(bannerRef.value)
   }
 })
 
-onMounted(() => {
-  if (visible.value) {
-    nextTick(() => syncOffset())
-  }
+onMounted(async () => {
+  if (!visible.value) return
+  await nextTick()
+  syncOffset()
+  await playEnter()
 })
 
 onBeforeUnmount(() => {
   resizeObserver?.disconnect()
+  enterAnim?.revert()
   clearOffset()
 })
 </script>
@@ -94,18 +121,24 @@ onBeforeUnmount(() => {
   z-index: 140;
   padding: 0.65rem 0.75rem calc(0.65rem + env(safe-area-inset-bottom));
   pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+
+  @media (prefers-reduced-motion: reduce) {
+    opacity: 1;
+  }
 
   &-inner {
     display: grid;
     gap: 0.75rem;
     width: 100%;
     margin: 0;
-    padding: 0.85rem 1rem;
-    border: 1px solid $color-border;
-    border-radius: 1.05rem;
-    background: rgb(255 255 255 / 96%);
-    box-shadow: 0 18px 40px rgb(7 11 20 / 16%);
-    backdrop-filter: blur(12px);
+    padding: 0.9rem 1.05rem;
+    border: 1px solid rgb(255 255 255 / 10%);
+    border-radius: 1.15rem;
+    background: $glass-highlight, $glass-fill;
+    box-shadow: $glass-shadow;
+    backdrop-filter: $glass-blur;
     pointer-events: auto;
 
     @include breakpoint(md) {
@@ -114,14 +147,14 @@ onBeforeUnmount(() => {
       grid-template-columns: 1fr auto;
       align-items: center;
       gap: 1.25rem;
-      padding: 1.15rem 1.3rem;
+      padding: 1.15rem 1.35rem;
     }
   }
 
   &-title {
     display: none;
     margin: 0 0 0.35rem;
-    color: $color-secondary;
+    color: #fff;
     font-size: 1.02rem;
     font-weight: 800;
     letter-spacing: -0.02em;
@@ -144,7 +177,7 @@ onBeforeUnmount(() => {
     }
 
     a {
-      color: $color-primary;
+      color: $color-accent;
       font-weight: 700;
       text-decoration: underline;
       text-underline-offset: 0.15em;

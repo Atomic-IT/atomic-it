@@ -159,7 +159,7 @@ async function submitForm() {
   <form
     ref="formRef"
     class="contact-form"
-    :class="{ 'contact-form-embedded': props.embedded }"
+    :class="props.embedded ? 'contact-form-embedded' : 'glass-surface'"
     :aria-labelledby="props.titleId"
     @submit.prevent="submitForm"
   >
@@ -169,25 +169,6 @@ async function submitForm() {
 
     <label class="contact-form-field">
       <span class="contact-form-label">
-        <svg
-          class="contact-form-icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          aria-hidden="true"
-        >
-          <path
-            d="M4 6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-11Z"
-            stroke="currentColor"
-            stroke-width="1.8"
-          />
-          <path
-            d="m5 7 7 6 7-6"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          />
-        </svg>
         {{ $t('cta.form.email') }}
       </span>
       <input
@@ -195,33 +176,13 @@ async function submitForm() {
         type="email"
         name="email"
         autocomplete="email"
+        placeholder="name@company.pl"
         required
       />
     </label>
 
     <div class="contact-form-field">
-      <span class="contact-form-label" :id="`${selectId}-label`">
-        <svg
-          class="contact-form-icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          aria-hidden="true"
-        >
-          <rect
-            x="3.5"
-            y="4.5"
-            width="17"
-            height="15"
-            rx="2"
-            stroke="currentColor"
-            stroke-width="1.8"
-          />
-          <path
-            d="M3.5 9.5h17M8 4.5v15"
-            stroke="currentColor"
-            stroke-width="1.8"
-          />
-        </svg>
+      <span :id="`${selectId}-label`" class="contact-form-label">
         {{ $t('cta.form.siteType') }}
       </span>
       <div ref="selectRoot" class="contact-form-select">
@@ -246,7 +207,7 @@ async function submitForm() {
             <path
               d="M4 6.2 8 10l4-3.8"
               stroke="currentColor"
-              stroke-width="1.8"
+              stroke-width="1.6"
               stroke-linecap="round"
               stroke-linejoin="round"
             />
@@ -280,23 +241,6 @@ async function submitForm() {
 
     <label class="contact-form-field">
       <span class="contact-form-label">
-        <svg
-          class="contact-form-icon"
-          viewBox="0 0 24 24"
-          fill="none"
-          aria-hidden="true"
-        >
-          <path
-            d="M12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"
-            stroke="currentColor"
-            stroke-width="1.8"
-          />
-          <path
-            d="M19.5 10.2c0 5.2-5.3 9.3-7.1 10.5a.7.7 0 0 1-.8 0C9.8 19.5 4.5 15.4 4.5 10.2a7.5 7.5 0 0 1 15 0Z"
-            stroke="currentColor"
-            stroke-width="1.8"
-          />
-        </svg>
         {{ $t('cta.form.context') }}
       </span>
       <input
@@ -337,78 +281,67 @@ async function submitForm() {
 
 <style lang="scss" scoped>
 .contact-form {
+  position: relative;
   display: grid;
-  gap: 0.95rem;
-  padding: 1.35rem 1.4rem 1.5rem;
-  border: 1px solid $color-border;
-  border-radius: 1.4rem;
-  background: #fff;
-  box-shadow:
-    0 40px 80px rgb(7 11 20 / 12%),
-    0 1px 0 rgb(255 255 255 / 80%) inset;
+  gap: 1.05rem;
+  padding: 1.65rem;
+  border-radius: 1.5rem;
 
   &-embedded {
-    padding: 1.35rem 1.4rem 1.5rem;
+    padding: 1.65rem;
     border: 0;
     box-shadow: none;
     background: transparent;
+    backdrop-filter: none;
 
     .contact-form-title {
-      padding-right: 2.6rem;
-    }
-
-    .contact-form-field,
-    .contact-form-select,
-    .contact-form-trigger {
-      width: 100%;
-      min-width: 0;
+      padding-right: 2.5rem;
     }
   }
 
   &-title {
     margin: 0 0 0.15rem;
     font-size: 1.2rem;
-    font-weight: 800;
-    letter-spacing: -0.03em;
-    color: $color-secondary;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: $photon;
   }
 
   &-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-  }
-
-  &-icon {
-    width: 1.05rem;
-    height: 1.05rem;
-    color: $color-primary;
-    flex-shrink: 0;
+    display: block;
+    color: $platinum;
+    font-size: 0.84rem;
+    font-weight: 500;
   }
 
   &-field {
     display: grid;
-    gap: 0.35rem;
-    font-size: 0.9rem;
-    font-weight: 700;
-    color: $color-secondary;
+    gap: 0.42rem;
 
     input {
       width: 100%;
-      min-height: 3.05rem;
+      min-height: 3.1rem;
       padding: 0.85rem 1rem;
-      border: 1px solid $color-border;
-      border-radius: $radius-sm;
-      background: #f7f9fc;
-      color: $color-secondary;
+      border: 1px solid rgb(255 255 255 / 12%);
+      border-radius: 0.85rem;
+      background: rgb(255 255 255 / 4%);
+      color: $photon;
       font: inherit;
-      font-weight: 500;
+      font-size: 0.96rem;
+      transition:
+        border-color 0.2s ease,
+        background-color 0.2s ease,
+        box-shadow 0.2s ease;
+
+      &::placeholder {
+        color: rgb(142 149 165 / 58%);
+      }
 
       &:focus {
-        outline: 2px solid rgb(24 73 214 / 35%);
-        outline-offset: 1px;
-        border-color: $color-primary;
-        background: #fff;
+        outline: none;
+        border-color: rgb(255 255 255 / 36%);
+        background: rgb(255 255 255 / 7%);
+        box-shadow: 0 0 0 3px rgb(91 140 255 / 18%);
       }
     }
   }
@@ -423,35 +356,37 @@ async function submitForm() {
     justify-content: space-between;
     gap: 0.8rem;
     width: 100%;
-    min-height: 3.05rem;
+    min-height: 3.1rem;
     padding: 0.85rem 1rem;
-    border: 1px solid $color-border;
-    border-radius: $radius-sm;
-    background: #f7f9fc;
-    color: $color-secondary;
+    border: 1px solid rgb(255 255 255 / 12%);
+    border-radius: 0.85rem;
+    background: rgb(255 255 255 / 4%);
+    color: $photon;
     font: inherit;
-    font-weight: 500;
+    font-size: 0.96rem;
     text-align: left;
     cursor: pointer;
+    transition:
+      border-color 0.2s ease,
+      background-color 0.2s ease;
 
     svg {
       width: 1rem;
       height: 1rem;
-      color: $color-primary;
+      color: $dust;
       transition: transform 0.2s ease;
       flex-shrink: 0;
     }
 
     &-empty {
-      color: $color-fg-muted;
+      color: rgb(142 149 165 / 68%);
     }
 
     &-open,
     &:focus-visible {
-      outline: 2px solid rgb(24 73 214 / 35%);
-      outline-offset: 1px;
-      border-color: $color-primary;
-      background: #fff;
+      outline: none;
+      border-color: rgb(255 255 255 / 36%);
+      background: rgb(255 255 255 / 7%);
     }
 
     &-open svg {
@@ -464,40 +399,41 @@ async function submitForm() {
     top: calc(100% + 0.4rem);
     right: 0;
     left: 0;
-    z-index: 8;
+    z-index: 25;
     display: grid;
     gap: 0.2rem;
     margin: 0;
-    padding: 0.4rem;
+    padding: 0.45rem;
     list-style: none;
-    border: 1px solid $color-border;
-    border-radius: $radius-sm;
-    background: #fff;
-    box-shadow: 0 18px 40px rgb(7 11 20 / 12%);
+    border: 1px solid rgb(255 255 255 / 16%);
+    border-radius: 0.95rem;
+    background: $glass-highlight, $glass-fill;
+    box-shadow: $glass-shadow;
+    backdrop-filter: $glass-blur;
   }
 
   &-option {
     padding: 0.7rem 0.85rem;
     border-radius: 0.65rem;
-    color: $color-secondary;
-    font-weight: 600;
-    line-height: 1.3;
+    color: $platinum;
+    font-size: 0.94rem;
+    font-weight: 500;
     cursor: pointer;
 
     &-active {
-      background: $color-primary-muted;
-      color: $color-primary;
+      background: rgb(255 255 255 / 10%);
+      color: $photon;
     }
 
     &-picked {
-      color: $color-primary;
+      color: $cerenkov-soft;
     }
   }
 
   &-status {
     margin: 0;
-    font-size: $font-size-sm;
-    font-weight: 600;
+    font-size: 0.88rem;
+    font-weight: 500;
 
     &-error {
       color: $color-error;

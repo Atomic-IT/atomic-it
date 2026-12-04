@@ -1,11 +1,12 @@
 {
   "meta": {
-    "title": "Strony WWW dla lokalnych firm | Atomic IT (Lublin)",
-    "description": "Strona, która zbiera telefony i zapytania — nie tylko „ładnie wygląda”. Jasna wycena przed startem. Napisz, umówimy 20 min."
+    "title": "Strony WWW dla małych firm | Atomic IT (Lublin)",
+    "description": "Strona, która zbiera telefony i zapytania od klientów z okolicy. Jasna wycena przed startem. Napisz, umówimy 20 min rozmowy."
   },
   "nav": {
+    "showcase": "Realizacje",
     "process": "Jak działamy",
-    "pricing": "Cennik",
+    "pricing": "Inwestycja",
     "work": "Po starcie",
     "contact": "Kontakt",
     "quote": "Zapytaj o wycenę",
@@ -16,20 +17,20 @@
     "cookies": "Cookies"
   },
   "whatsapp": {
-    "prefill": "Cześć, interesuje mnie strona WWW dla lokalnej firmy."
+    "prefill": "Cześć, interesuje mnie strona WWW dla małej firmy."
   },
   "sticky": {
     "aria": "Szybki kontakt",
     "whatsapp": "WhatsApp"
   },
   "hero": {
-    "badge": "Strony WWW dla lokalnych firm · wycena przed startem",
+    "badge": "Strony WWW dla małych firm · wycena przed startem",
     "titleLine1": "Strona, która",
-    "titleLine2": "zbiera zapytania.",
-    "lead": "Dla gabinetów, salonów i usług z okolicy. Jedna osoba od rozmowy do publikacji — wiesz, ile płacisz, zanim zaczynamy.",
+    "titleLine2": "zbiera zapytania",
+    "lead": "Dla gabinetów, salonów i usług z okolicy. Jedna osoba prowadzi temat od rozmowy do publikacji.",
     "ctaSecondary": "Napisz na WhatsApp",
     "ctaHint": "Bezpłatna rozmowa · bez zobowiązań",
-    "formTitle": "Bezpłatna wycena · 20 min",
+    "formTitle": "Bezpłatna rozmowa · 20 min",
     "pills": {
       "a": "Odpowiedź tego samego dnia",
       "b": "Cena przed startem",
@@ -41,254 +42,381 @@
     "items": {
       "a": "Lublin",
       "b": "Odpowiedź tego samego dnia",
-      "c": "Cena przed startem",
-      "d": "Sp. z o.o. — dane w stopce"
+      "c": "Wycena przed jakąkolwiek pracą",
+      "d": "Sp. z o.o. · dane w stopce"
+    }
+  },
+  "atomic": {
+    "scrollPrompt": "Przewiń, aby rozłożyć atom na czynniki pierwsze",
+    "stages": {
+      "s0": "Atom",
+      "s1": "Orbity",
+      "s2": "Jądro",
+      "s3": "Kwarki",
+      "s4": "Synteza"
+    },
+    "quarks": {
+      "titleLead": "Co musi mieć strona,",
+      "titleRest": "żeby",
+      "titleAccent": "dzwonił telefon.",
+      "lead": "Dla gabinetów, salonów, warsztatów i kancelarii liczą się trzy konkretne rzeczy.",
+      "items": {
+        "up": {
+          "title": "Telefon i dojazd jednym kliknięciem",
+          "text": "Klient wchodzi z komórki. Od razu widzi numer telefonu, ceny i przycisk nawigacji do Twojego zakładu."
+        },
+        "down": {
+          "title": "Ceny edytujesz sam",
+          "text": "Sam zmieniasz cennik, godziny otwarcia i zdjęcia w prostym panelu, bez dzwonienia po programistę."
+        },
+        "strange": {
+          "title": "Połączenie z Google Maps",
+          "text": "Spinamy stronę z wizytówką Google, żeby ludzie szukający usług w Twojej dzielnicy trafiali prosto do Ciebie."
+        }
+      }
+    }
+  },
+  "showcase": {
+    "title": "Nasze realizacje w praktyce.",
+    "lead": "Od rozbudowanej platformy po szybkie strony dla firm usługowych. Zobacz, co wdrożyliśmy.",
+    "deliverablesLabel": "Co wdrożyliśmy",
+    "cta": "Zapytaj o podobny projekt",
+    "items": {
+      "clinic": {
+        "index": "01",
+        "sector": "WontWait",
+        "timeline": "Polska i Wielka Brytania",
+        "title": "WontWait",
+        "domain": "staging.wontwait.app",
+        "summary": "Platforma sąsiedzkiej pomocy, oddawania rzeczy i usług z okolicy działająca w Polsce i Wielkiej Brytanii. Użytkownicy publikują ogłoszenia na żywej mapie okolicy, piszą na czacie i rozliczają zlecenia online.",
+        "metricValue": "PL i UK",
+        "metricLabel": "dwa kraje obsługiwane na wspólnej mapie ogłoszeń",
+        "speedValue": "Na żywo",
+        "speedLabel": "powiadomienia, czat między użytkownikami i płatności",
+        "pingApp": "WontWait · W okolicy",
+        "pingText": "Nowa prośba o pomoc 400 m od Ciebie · Warszawa",
+        "tags": {
+          "a": "Mapa ogłoszeń w okolicy aktualizowana w czasie rzeczywistym",
+          "b": "Wbudowany komunikator, system ocen i weryfikacja profili",
+          "c": "Dwie wersje językowe i płatności Stripe w PLN oraz GBP"
+        }
+      },
+      "selekt": {
+        "index": "02",
+        "sector": "Selekt",
+        "timeline": "E-commerce · myślistwo i strzelectwo",
+        "title": "Sklep Selekt",
+        "domain": "sklepselekt.pl",
+        "summary": "Sklep z odzieżą, optyką i akcesoriami myśliwskimi. Klient od razu widzi nowości sezonu, filtruje kategorie i kupuje sprzęt gotowy na teren — bez szukania po katalogach PDF.",
+        "metricValue": "NOWOŚĆ",
+        "metricLabel": "wyraźne oznaczenia nowości i promocji w siatce produktów",
+        "speedValue": "Szybko",
+        "speedLabel": "od kategorii do koszyka na telefonie i desktopie",
+        "pingApp": "Selekt · Sklep",
+        "pingText": "Dodano do koszyka: Deerhunter — nowa kolekcja",
+        "tags": {
+          "a": "Kategorie odzieży, optyki, bezpieczeństwa i akcesoriów",
+          "b": "Hero sezonowe marek premium z jasnym CTA „Sprawdź”",
+          "c": "Szybkie wyszukiwanie i koszyk zawsze pod ręką w nagłówku"
+        }
+      },
+      "move3d": {
+        "index": "03",
+        "sector": "3Dmove",
+        "timeline": "E-commerce · filamenty i druk 3D",
+        "title": "Sklep 3Dmove",
+        "domain": "sklep.3dmove.pl",
+        "summary": "Sklep z filamentami technicznymi, kompozytami CF i usługami druku 3D. Klienci szybko znajdują materiał pod prototyp albo krótką serię, dodają do koszyka i zamawiają bez zbędnych kroków.",
+        "metricValue": "CF",
+        "metricLabel": "pełna linia kompozytów węglowych: PPS-CF, PPA-CF, PA6-CF",
+        "speedValue": "1 klik",
+        "speedLabel": "od karty produktu do koszyka na telefonie i desktopie",
+        "pingApp": "3Dmove · Sklep",
+        "pingText": "Dodano do koszyka: Filament PPS-CF 1 kg",
+        "tags": {
+          "a": "Katalog filamentów od PLA/PETG po wysokotemperaturowe CF",
+          "b": "Wyraźne warianty kolorów i szybkie dodawanie do koszyka",
+          "c": "Sekcja usług druku na zamówienie obok sprzedaży materiałów"
+        }
+      },
+      "cvportfolio": {
+        "index": "04",
+        "sector": "CV Portfolio",
+        "timeline": "SaaS · szablony portfolio i CV",
+        "title": "CV Portfolio",
+        "domain": "cv-portfolio.com",
+        "summary": "Platforma z edytowalnymi szablonami portfolio online i żywego CV. Ten sam edytor, różne layouty — od minimalnego po klasyczne i bold — gotowe do publikacji bez kodu.",
+        "metricValue": "3+",
+        "metricLabel": "gotowe layouty: Minimal, Classic i Bold w jednym edytorze",
+        "speedValue": "Edit",
+        "speedLabel": "od szablonu do live portfolio w kilku kliknięciach",
+        "pingApp": "CV Portfolio · Templates",
+        "pingText": "Otwarto edycję szablonu: Minimal — Sophie Clarke",
+        "tags": {
+          "a": "Szablony portfolio i CV z jednym wspólnym edytorem",
+          "b": "Layouty Minimal, Classic i Bold pod różne branże",
+          "c": "Szybki start: Sign up i edycja wybranego template’u"
+        }
+      },
+      "nucleify": {
+        "index": "05",
+        "sector": "Nucleify",
+        "timeline": "Produkt SaaS · CLI i playground",
+        "title": "Nucleify",
+        "domain": "nucleify.io",
+        "summary": "Narzędzie do migracji, które przenosi istniejącą aplikację na inny framework bez pisania jej od nowa. CLI konwertuje aplikacje Next, Nuxt, Vue, React, Astro, Svelte i Solid.",
+        "metricValue": "7+",
+        "metricLabel": "frameworków w jednym module emit / convert",
+        "speedValue": "1 komenda",
+        "speedLabel": "nuc emit convert — migracja całego produktu as-is",
+        "pingApp": "Nucleify · CLI",
+        "pingText": "nuc emit convert web --target=next --path=./app",
+        "tags": {
+          "a": "Migracja istniejącej aplikacji bez rewrite do *.nuc.tsx",
+          "b": "Wspólne tokeny designu i emit do idiomatycznego kodu hosta",
+          "c": "Playground i CLI do testowania portable UI oraz convert"
+        }
+      }
     }
   },
   "trusted": {
     "label": "Dla kogo",
     "title": "Dla firm, do których wchodzi się z ulicy.",
-    "lead": "Gabinet, salon, warsztat, kancelaria, lokal, gastronomia — jeśli klienci przychodzą do Ciebie, robimy stronę pod to.",
-    "note": "Pierwsze case’y w toku — albo napisz, pokażemy podobny układ.",
+    "lead": "Gabinet, salon, warsztat, kancelaria, sklep, restauracja. Jeśli klienci przychodzą do Ciebie z okolicy, robimy stronę pod nich.",
+    "note": "Napisz, a pokażemy układ dopasowany do Twojej branży.",
     "items": {
       "a": {
         "name": "Gabinety",
-        "hint": "Lekarze, dentyści, terapeuci"
+        "hint": "Lekarze, dentyści, fizjoterapeuci"
       },
       "b": {
         "name": "Salony",
-        "hint": "Uroda, fryzjerstwo, wellness"
+        "hint": "Kosmetyka, fryzjerstwo, masaże"
       },
       "c": {
         "name": "Warsztaty",
-        "hint": "Rzemiosło, naprawy, makers"
+        "hint": "Mechanika, detailing, rzemiosło"
       },
       "d": {
         "name": "Kancelarie",
-        "hint": "Prawnicy i doradcy"
+        "hint": "Adwokaci, radcowie, biura rachunkowe"
       },
       "e": {
-        "name": "Usługi lokalne",
-        "hint": "Usługi i sklepy z okolicy"
+        "name": "Firmy usługowe",
+        "hint": "Instalatorzy, sprzątanie, obsługa eventów"
       },
       "f": {
         "name": "Gastronomia",
-        "hint": "Restauracje, kawiarnie, catering"
+        "hint": "Kawiarnie, bistro, catering"
       }
     }
   },
   "problem": {
     "eyebrow": "Problem",
     "title": "Strona zrobiona „przy okazji” nie sprzedaje.",
-    "lead": "Powstaje szybko, wygląda tanio, nikt nie ogarnia poprawek. Nie potrzebujesz kolejnej obietnicy — potrzebujesz kogoś, kto bierze temat na siebie.",
+    "lead": "Powstaje w pośpiechu, wygląda tanio i nikt nie pilnuje poprawek. Zamiast kolejnej oferty potrzebujesz jednej osoby, która odpowiada za cały projekt.",
     "beforeLabel": "Zwykle",
     "afterLabel": "Atomic IT",
     "badTitle": "Zostajesz z problemem",
-    "goodTitle": "Dostajesz wynik",
-    "beforeCaption": "Wielu ludzi, mglista cena i strona, która nic nie sprzedaje.",
-    "afterCaption": "Jeden kontakt, cena znana przed startem, strona zbiera zapytania.",
-    "pricingLink": "Zobacz orientacyjny cennik",
+    "goodTitle": "Dostajesz działającą stronę",
+    "beforeCaption": "Kilku podwykonawców, niejasna cena i strona, z której nikt nie dzwoni.",
+    "afterCaption": "Jeden opiekun, jasny plan ustalony na starcie i strona, która zbiera zapytania.",
+    "pricingLink": "Zobacz orientacyjną inwestycję",
     "bridge": "VS",
     "bad": {
-      "a": "Nikt nie odpowiada za całość - każdy zrzuca winę",
-      "b": "Wycena „wyjdzie w praniu” i extras bez końca",
-      "c": "Poprawki wiszą tygodniami — nie wiesz, co się dzieje",
-      "d": "Po publikacji zostajesz sam z tanim, martwym efektem"
+      "a": "Nikt nie odpowiada za całość, każdy zrzuca winę na innych",
+      "b": "Wycena „wyjdzie w praniu” i dopłaty za każdy drobiazg",
+      "c": "Poprawki wiszą tygodniami i nie wiadomo, na czym stoisz",
+      "d": "Po publikacji zostajesz sam ze stroną, której nie da się edytować"
     },
     "good": {
-      "a": "Jedna osoba prowadzi temat od rozmowy do startu",
-      "b": "Cena ustalona przed startem — szczegóły niżej",
-      "c": "Widzisz postęp i rozmawiasz po ludzku",
-      "d": "Po starcie zostajemy: zmiany szybko, strona pracuje"
+      "a": "Jedna osoba prowadzi projekt od pierwszej rozmowy do uruchomienia",
+      "b": "Stała cena ustalona przed startem",
+      "c": "Widzisz postęp prac i rozmawiasz bez technicznego żargonu",
+      "d": "Po starcie zostajemy pod ręką, gdy trzeba coś zmienić"
     }
   },
   "steps": {
     "eyebrow": "Jak działamy",
-    "title": "Od pierwszej wiadomości do działającej strony.",
-    "lead": "Trzy kroki. Cena przed startem. Bez przeciągania.",
-    "ctaHint": "Bezpłatna wycena. Bez zobowiązań.",
+    "titleLead": "Od pierwszej wiadomości",
+    "titleRest": "do",
+    "titleAccent": "działającej strony.",
+    "lead": "Trzy kroki, wycena przed startem i konkretny termin.",
+    "ctaHint": "Bezpłatna wycena, bez zobowiązań.",
     "items": {
       "talk": {
         "step": "01",
         "time": "ok. 20 minut",
         "title": "Rozmawiamy",
-        "text": "Krótka rozmowa o firmie. Potem jasna wycena — bez presji."
+        "text": "Mówisz, czym zajmuje się firma i jakich klientów szukasz. Po rozmowie dostajesz dokładną wycenę."
       },
       "build": {
         "step": "02",
-        "time": "zwykle 2–4 tygodnie",
+        "time": "2–4 tygodnie",
         "title": "Budujemy",
-        "text": "Projekt, treść i kod w jednym miejscu. Widzisz postęp na bieżąco."
+        "text": "Piszemy teksty, projektujemy układ i kodujemy stronę. Na bieżąco widzisz działającą wersję roboczą."
       },
       "live": {
         "step": "03",
-        "time": "publikacja + opiekun",
+        "time": "publikacja + opieka",
         "title": "Startujemy",
-        "text": "Startujemy spokojnie. Po starcie zostajemy — poprawki nie wiszą miesiącami."
+        "text": "Podpinamy domenę, konfigurujemy mapy Google i pokazujemy, jak edytować teksty w panelu."
       }
     }
   },
   "pricing": {
-    "eyebrow": "Cennik",
-    "title": "Ile to kosztuje?",
-    "lead": "Widełki na start. Dokładną kwotę dostajesz po krótkiej rozmowie — zanim cokolwiek zaczynamy.",
+    "eyebrow": "Inwestycja",
+    "title": "Jaka to inwestycja?",
+    "lead": "Poniżej widzisz widełki inwestycji. Dokładną kwotę podajemy po 20-minutowej rozmowie, zanim ruszymy z pracami.",
     "net": "netto",
-    "note": "Kwoty orientacyjne. Finalna wycena po rozmowie 20 min — zawsze przed startem.",
+    "note": "Kwoty orientacyjne. Finalną wartość inwestycji poznajesz po krótkiej rozmowie, zawsze przed startem.",
     "cta": "Zapytaj o wycenę",
-    "ctaAlt": "Albo napisz niżej",
+    "ctaAlt": "Albo napisz wiadomość niżej",
     "cmsBadge": "CMS",
-    "faqTitle": "Krótko o cenie",
+    "faqTitle": "Pytania o inwestycję",
     "packages": {
       "landing": {
         "label": "Start",
-        "name": "Wizytówka",
-        "cta": "Zapytaj o wizytówkę",
-        "price": "od 2 900 zł",
-        "for": "Szybki start: strona, która od razu zbiera telefony i wiadomości — bez czekania na programistę przy każdej zmianie.",
+        "name": "Strona firmowa",
+        "cta": "Zapytaj o stronę firmową",
+        "price": "od 3 900 zł",
+        "for": "Przejrzysta strona firmowa, która zbiera telefony i zapytania. Wszystkie teksty, zdjęcia i ceny zmieniasz samodzielnie w panelu.",
         "items": {
-          "a": "1–3 podstrony pod telefon: oferta, zaufanie, kontakt",
-          "b": "Formularz, WhatsApp i mapa — klik i dzwonią",
-          "c": "CMS: sam zmieniasz teksty, zdjęcia i dane kontaktowe",
-          "d": "Publikacja + podstawowe SEO (Google i mapy)",
-          "e": "Krótkie szkolenie — edytujesz bez żargonu"
+          "a": "3–5 podstron projektowanych pod telefon: start, oferta, o firmie, kontakt",
+          "b": "Formularz, przycisk WhatsApp i mapa z dojazdem",
+          "c": "Panel CMS do samodzielnej zmiany tekstów, zdjęć i cen",
+          "d": "Publikacja na domenie i konfiguracja pod Google Maps",
+          "e": "Krótkie szkolenie z obsługi panelu"
         }
       },
       "company": {
-        "label": "Najczęściej",
-        "name": "Strona firmowa",
-        "cta": "Zapytaj o stronę firmową",
-        "price": "od 5 900 zł",
-        "for": "Pełna strona pod zapytania: jasna oferta, zaufanie i panel, w którym aktualizujesz treści bez agencji przy każdym przecinku.",
+        "label": "Najczęściej wybierana",
+        "name": "Rozbudowana strona",
+        "cta": "Zapytaj o rozbudowaną stronę",
+        "price": "od 7 900 zł",
+        "for": "Zaawansowana strona z osobnymi podstronami dla usług, dedykowanymi sekcjami lub integracjami, napisanymi tekstami i prostym panelem edycji.",
         "items": {
-          "a": "Kilka podstron: oferta, o nas, usługi, kontakt",
-          "b": "Treść napisana pod Twoich klientów (w uzgodnionym zakresie)",
-          "c": "CMS do edycji treści, cennika, godzin i zdjęć",
-          "d": "Formularz, kontakt i układ przyjazny Google",
-          "e": "Opieka po starcie + szkolenie z panelu"
+          "a": "Osobne podstrony usług, o nas, cennik, realizacje i kontakt",
+          "b": "Teksty napisane na podstawie rozmowy z Tobą",
+          "c": "Panel CMS do edycji oferty, cennika, godzin otwarcia i zdjęć",
+          "d": "Formularze kontaktowe i struktura przygotowana pod wyszukiwarkę Google",
+          "e": "Wsparcie techniczne po starcie i szkolenie z panelu"
         }
       }
     },
     "faq": {
       "a": {
-        "q": "Czy cena może się zmienić w trakcie?",
-        "a": "Tylko gdy zmieniasz zakres prac — i mówimy o tym wcześniej, zanim cokolwiek dopłacasz."
+        "q": "Czy inwestycja może wzrosnąć w trakcie prac?",
+        "a": "Tylko jeśli w trakcie projektu zdecydujesz się dołożyć nowe funkcje lub podstrony. Zawsze mówimy o tym wcześniej."
       },
       "b": {
-        "q": "Co jest w cenie?",
-        "a": "Projekt, treść w uzgodnionym zakresie, wdrożenie, CMS do edycji treści, publikacja i krótkie przeszkolenie z panelu."
+        "q": "Co dokładnie wchodzi w inwestycję?",
+        "a": "Projekt graficzny, przygotowanie tekstów w ustalonym zakresie, kodowanie, panel CMS, uruchomienie na domenie i krótkie szkolenie."
       },
       "c": {
-        "q": "Czego nie ma w cenie?",
-        "a": "Kampanii Ads, sklepu, aplikacji ani wielomiesięcznego copywritingu „książki o firmie”."
+        "q": "Czego nie obejmuje inwestycja?",
+        "a": "Płatnych kampanii Google Ads, sklepów internetowych ani rozbudowanych aplikacji webowych."
       }
     }
   },
   "work": {
     "eyebrow": "Po publikacji",
-    "title": "Strona ma dzwonić. Nie wisieć w internecie.",
-    "lead": "Cel: ktoś z okolicy znajduje Cię na telefonie i zostawia sprawę — nie „odwiedzinę”.",
-    "note": "Case’y publikujemy, gdy klient się zgodzi. Poniżej — jak ma działać strona od pierwszego dnia.",
+    "title": "Strona ma przynosić telefony i wiadomości.",
+    "lead": "Klient z okolicy otwiera stronę na telefonie, w kilka sekund sprawdza ofertę i od razu się odzywa.",
+    "note": "Tak wygląda ścieżka klienta na gotowej stronie od pierwszego dnia po uruchomieniu.",
     "beats": {
       "a": {
         "step": "01",
-        "title": "Znajdują Cię",
-        "text": "W Google, na mapach, z polecenia. Wchodzą z komórki, nie z biurka."
+        "title": "Wchodzą z telefonu",
+        "text": "Trafiają do Ciebie z wyszukiwarki Google, z map albo z polecenia znajomego."
       },
       "b": {
         "step": "02",
-        "title": "Rozumieją od razu",
-        "text": "Kim jesteś, co robisz, czy warto zaufać. Bez zgadywania i menu-labiryntu."
+        "title": "Od razu widzą konkrety",
+        "text": "Sprawdzają zakres usług, widełki cenowe, zdjęcia i adres bez przeklikiwania się przez ukryte zakładki."
       },
       "c": {
         "step": "03",
-        "title": "Zostawiają kontakt",
-        "text": "Dzwonią, piszą albo rezerwują. Ty dostajesz konkret - nie martwe „odwiedziny”."
+        "title": "Dzwonią albo piszą",
+        "text": "Klikają numer telefonu, wysyłają wiadomość na WhatsApp albo rezerwują wizytę w formularzu."
       }
     },
     "phone": {
       "hint": "Na Twoim telefonie",
-      "example": "Przykład — tak może wyglądać dzień po starcie",
+      "example": "Dzień po uruchomieniu strony",
       "time": "12:41",
       "date": "Dziś po południu"
     },
     "pings": {
       "call": {
         "app": "Telefon",
-        "title": "Połączenie z map",
-        "text": "Klient właśnie kliknął „Zadzwoń”."
+        "title": "Połączenie z Google Maps",
+        "text": "Klient kliknął przycisk „Zadzwoń”."
       },
       "chat": {
         "app": "WhatsApp",
         "title": "Nowa wiadomość",
-        "text": "„Czy jutro da się wpaść?”"
+        "text": "„Dzień dobry, czy jutro znajdzie się wolny termin?”"
       },
       "book": {
         "app": "Terminarz",
-        "title": "Nowy termin",
-        "text": "Czwartek · 10:00 - ze strony."
+        "title": "Nowa rezerwacja",
+        "text": "Czwartek · 10:00 · zgłoszenie ze strony."
       }
     }
   },
   "fit": {
     "eyebrow": "Uwaga",
-    "title": "Nie dla każdego. I to jest OK.",
-    "lead": "Najlepiej działa przy zaufaniu i krótkich ustaleniach. Lepiej wiedzieć to na starcie.",
+    "titleLead": "Sprawdźmy, czy",
+    "titleRest": "do siebie",
+    "titleAccent": "pasujemy.",
+    "lead": "Najlepsze strony powstają wtedy, gdy obie strony szanują swój czas. Lepiej ustalić to przed startem.",
     "noBadge": "Nie",
     "yesBadge": "Tak",
-    "noTitle": "Raczej nie, jeśli",
-    "yesTitle": "Pogodzimy się, jeśli",
+    "noTitle": "Nie dogadamy się, jeśli",
+    "yesTitle": "Będzie nam po drodze, jeśli",
     "no": {
-      "a": "Szukasz cudów za symboliczne pieniądze",
-      "b": "Nie masz 20 minut na ustalenia",
-      "c": "Chcesz miesiącami sterować każdym pikselem"
+      "a": "Szukasz najtańszego wykonawcy za kilkaset złotych",
+      "b": "Nie masz 20 minut, żeby opowiedzieć o swojej firmie",
+      "c": "Chcesz miesiącami przestawiać każdy piksel"
     },
     "yes": {
-      "a": "Wiesz, czym się zajmujesz i dla kogo",
-      "b": "Chcesz stronę, która budzi zaufanie",
-      "c": "Oddajesz „jak”, a oceniasz efekt"
+      "a": "Wiesz, komu pomagasz i jakie usługi sprzedajesz",
+      "b": "Potrzebujesz porządnej strony, która wzbudza zaufanie klientów",
+      "c": "Zostawiasz nam kwestie techniczne i oceniasz gotowy wynik"
     }
   },
   "cta": {
     "eyebrow": "Następny krok",
-    "title": "Umów bezpłatną rozmowę — 20 minut.",
-    "lead": "Pogadamy o firmie i celu strony. Jeśli pasujemy — dostaniesz wycenę. Jeśli nie — usłyszysz to wprost.",
-    "points": {
-      "a": {
-        "title": "Odpowiedź tego samego dnia",
-        "text": "Nie wisisz w kolejce"
-      },
-      "b": { "title": "Bez presji", "text": "Rozmowa nic nie kosztuje" },
-      "c": {
-        "title": "Mówisz z konkretną osobą",
-        "text": "Nie z call center"
-      }
-    },
+    "titleLead": "Umów bezpłatną",
+    "titleAccent": "rozmowę (20 minut).",
+    "lead": "Porozmawiamy o Twojej firmie i o tym, czego potrzebujesz. Jeśli będziemy mogli pomóc, wyślemy dokładną wycenę. Jeśli nie, powiemy to wprost.",
     "whatsapp": "Napisz na WhatsApp",
-    "whatsappHint": "Zwykle odpisujemy tego samego dnia.",
-    "pricingLink": "Zobacz orientacyjny cennik",
+    "whatsappHint": "Zwykle odpisujemy w ciągu kilku godzin.",
+    "pricingLink": "Zobacz orientacyjną inwestycję",
     "dialogClose": "Zamknij",
-    "or": "albo wyślij krótką wiadomość",
+    "or": "Wyślij krótką wiadomość",
     "form": {
       "email": "E-mail",
-      "siteType": "Typ strony",
+      "siteType": "Czego potrzebujesz?",
       "siteTypePlaceholder": "Wybierz opcję",
-      "context": "Branża lub miasto (opcjonalnie)",
-      "contextPlaceholder": "np. gabinet · Lublin",
+      "context": "Branża i miasto (opcjonalnie)",
+      "contextPlaceholder": "np. gabinet stomatologiczny, Lublin",
       "types": {
-        "company": "Strona firmowa",
-        "landing": "Prosta wizytówka",
-        "refresh": "Odświeżenie istniejącej",
-        "help": "Nie wiem / potrzebuję pomocy"
+        "company": "Rozbudowana strona",
+        "landing": "Strona firmowa",
+        "refresh": "Przebudowa obecnej strony",
+        "help": "Trudno powiedzieć, potrzebuję porady"
       },
       "submit": "Wyślij wiadomość",
       "sending": "Wysyłanie…",
-      "success": "Dzięki! Wiadomość wysłana - wrócimy z odpowiedzią.",
-      "error": "Podaj poprawny e-mail i wybierz typ strony.",
-      "failed": "Nie udało się wysłać. Spróbuj ponownie lub napisz na WhatsApp."
+      "success": "Dzięki! Wiadomość dotarła, odezwiemy się dziś lub jutro rano.",
+      "error": "Wpisz poprawny adres e-mail i wybierz rodzaj strony.",
+      "failed": "Nie udało się wysłać formularza. Spróbuj ponownie lub napisz na WhatsApp."
     }
   },
   "footer": {
-    "tagline": "Strony WWW, które zbierają zapytania — bez technicznego chaosu.",
+    "tagline": "Projektujemy i wdrażamy strony WWW dla małych firm.",
     "navLabel": "Nawigacja w stopce",
     "navHeading": "Na stronie",
     "contactHeading": "Kontakt",
@@ -395,7 +523,7 @@
         "title": "3. Jak zarządzać zgodą",
         "paragraphs": [
           "Przy pierwszej wizycie pokażemy banner. Możesz zaakceptować wszystkie cookies albo zostać przy niezbędnych.",
-          "Zmianę decyzji zrobisz też na tej stronie albo usuwając dane lokalne przeglądarki (localStorage) dla atomic-it.site."
+          "Zmianę decyzji zrobisz też na tej stronie albo usuwając dane zapisane w przeglądarce (localStorage) dla atomic-it.site."
         ]
       },
       "third": {

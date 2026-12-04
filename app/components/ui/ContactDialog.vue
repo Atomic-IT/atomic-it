@@ -41,7 +41,7 @@ onBeforeUnmount(() => {
 
       <div
         ref="panelRef"
-        class="contact-dialog-panel"
+        class="contact-dialog-panel glass-surface"
         role="dialog"
         aria-modal="true"
         aria-labelledby="contact-dialog-form-title"
@@ -56,7 +56,7 @@ onBeforeUnmount(() => {
             <path
               d="M6 6l12 12M18 6 6 18"
               stroke="currentColor"
-              stroke-width="2"
+              stroke-width="1.8"
               stroke-linecap="round"
             />
           </svg>
@@ -85,46 +85,46 @@ onBeforeUnmount(() => {
     position: absolute;
     inset: 0;
     border: 0;
-    background: rgb(7 11 20 / 52%);
-    backdrop-filter: blur(6px);
+    background: rgb(0 0 0 / 72%);
+    backdrop-filter: blur(12px);
     cursor: pointer;
   }
 
   &-panel {
     position: relative;
     z-index: 1;
-    width: min(100%, 28rem);
+    width: min(100%, 28.5rem);
     max-height: min(92vh, 44rem);
     overflow: auto;
-    border: 1px solid $color-border;
-    border-radius: 1.4rem;
-    background: #fff;
-    box-shadow: 0 40px 80px rgb(7 11 20 / 22%);
+    border-radius: 1.55rem;
+    background: $glass-highlight, $glass-fill;
+    backdrop-filter: $glass-blur;
   }
 
   &-close {
     position: absolute;
-    top: 1rem;
-    right: 1rem;
+    top: 1.1rem;
+    right: 1.1rem;
     z-index: 2;
     display: grid;
     place-items: center;
-    width: 2.2rem;
-    height: 2.2rem;
+    width: 2.15rem;
+    height: 2.15rem;
     padding: 0;
-    border: 0;
-    border-radius: 999px;
-    background: #f1f5f9;
-    color: $color-secondary;
+    border: 1px solid rgb(255 255 255 / 14%);
+    border-radius: 50%;
+    background: rgb(255 255 255 / 6%);
+    color: $photon;
     cursor: pointer;
+    transition: background-color 0.2s ease;
 
     svg {
-      width: 1rem;
-      height: 1rem;
+      width: 0.95rem;
+      height: 0.95rem;
     }
 
     &:hover {
-      background: #e2e8f0;
+      background: rgb(255 255 255 / 14%);
     }
   }
 }

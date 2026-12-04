@@ -22,28 +22,28 @@ onMounted(() => hydrate())
 
 <template>
   <div class="legal">
-    <Header />
+    <MinimalHud />
     <main class="container legal-main">
-      <p class="section-eyebrow">{{ $t('cookies.eyebrow') }}</p>
       <h1 class="legal-title">{{ $t('cookies.title') }}</h1>
       <p class="legal-updated">{{ $t('cookies.updated') }}</p>
+      <Spacing size="sm" />
       <p class="legal-lead">{{ $t('cookies.lead') }}</p>
+      <Spacing size="lg" />
 
-      <section
-        v-for="key in sections"
-        :id="key"
-        :key="key"
-        class="legal-section"
-      >
-        <h2>{{ $t(`cookies.sections.${key}.title`) }}</h2>
-        <p v-for="(paragraph, index) in paragraphs(key)" :key="index">
-          {{ rt(paragraph) }}
-        </p>
-      </section>
+      <template v-for="key in sections" :key="key">
+        <section :id="key" class="legal-section">
+          <h2>{{ $t(`cookies.sections.${key}.title`) }}</h2>
+          <p v-for="(paragraph, index) in paragraphs(key)" :key="index">
+            {{ rt(paragraph) }}
+          </p>
+        </section>
+        <Spacing size="lg" />
+      </template>
 
       <section class="legal-section legal-manage">
         <h2>{{ $t('cookies.manageTitle') }}</h2>
         <p>{{ $t('cookies.manageText') }}</p>
+        <Spacing size="sm" />
         <div class="legal-actions">
           <MagneticButton compact variant="ghost" @click="acceptNecessary">
             {{ $t('cookies.banner.necessary') }}
@@ -58,15 +58,19 @@ onMounted(() => hydrate())
               : $t('cookies.statusNecessary') }}
         </p>
       </section>
+      <Spacing size="lg" />
 
-      <p class="legal-related">
-        {{ $t('cookies.related') }}
-        <NuxtLink :to="localePath('/privacy')">
-          {{ $t('nav.privacy') }}
-        </NuxtLink>
-      </p>
+      <div class="legal-related">
+        <Spacing size="sm" />
+        <p>
+          {{ $t('cookies.related') }}
+          <NuxtLink :to="localePath('/privacy')">
+            {{ $t('nav.privacy') }}
+          </NuxtLink>
+        </p>
+      </div>
+      <Spacing size="xl" />
     </main>
-    <Footer />
   </div>
 </template>
 
@@ -79,7 +83,6 @@ onMounted(() => hydrate())
   display: flex;
   flex-wrap: wrap;
   gap: 0.55rem;
-  margin-top: 1rem;
 }
 
 .legal-status {

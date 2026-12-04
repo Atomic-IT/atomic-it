@@ -26,33 +26,35 @@ useSeoMeta({
 
 <template>
   <div class="legal">
-    <Header />
+    <MinimalHud />
     <main class="container legal-main">
-      <p class="section-eyebrow">{{ $t('privacy.eyebrow') }}</p>
       <h1 class="legal-title">{{ $t('privacy.title') }}</h1>
       <p class="legal-updated">{{ $t('privacy.updated') }}</p>
+      <Spacing size="sm" />
       <p class="legal-lead">{{ $t('privacy.lead') }}</p>
+      <Spacing size="lg" />
 
-      <section
-        v-for="key in sections"
-        :id="key"
-        :key="key"
-        class="legal-section"
-      >
-        <h2>{{ $t(`privacy.sections.${key}.title`) }}</h2>
-        <p v-for="(paragraph, index) in paragraphs(key)" :key="index">
-          {{ rt(paragraph) }}
+      <template v-for="key in sections" :key="key">
+        <section :id="key" class="legal-section">
+          <h2>{{ $t(`privacy.sections.${key}.title`) }}</h2>
+          <p v-for="(paragraph, index) in paragraphs(key)" :key="index">
+            {{ rt(paragraph) }}
+          </p>
+        </section>
+        <Spacing size="lg" />
+      </template>
+
+      <div class="legal-related">
+        <Spacing size="sm" />
+        <p>
+          {{ $t('privacy.related') }}
+          <NuxtLink :to="localePath('/cookies')">
+            {{ $t('nav.cookies') }}
+          </NuxtLink>
         </p>
-      </section>
-
-      <p class="legal-related">
-        {{ $t('privacy.related') }}
-        <NuxtLink :to="localePath('/cookies')">
-          {{ $t('nav.cookies') }}
-        </NuxtLink>
-      </p>
+      </div>
+      <Spacing size="xl" />
     </main>
-    <Footer />
   </div>
 </template>
 

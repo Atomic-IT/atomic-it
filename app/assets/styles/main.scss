@@ -5,7 +5,9 @@
 }
 
 html {
+	color-scheme: dark;
 	scroll-behavior: smooth;
+	background: $void;
 
 	@media (prefers-reduced-motion: reduce) {
 		scroll-behavior: auto;
@@ -19,12 +21,13 @@ body {
 }
 
 body {
-	background: $color-bg;
-	color: $color-fg;
+	background-color: $void;
+	color: $photon;
 	font-family: $font-sans;
 	font-size: $font-size-md;
 	line-height: 1.6;
 	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizelegibility;
 }
 
 html.has-cookie-banner body {
@@ -48,96 +51,101 @@ textarea {
 }
 
 :focus-visible {
-	outline: 2px solid $color-primary;
+	outline: 2px solid $cerenkov-soft;
 	outline-offset: 3px;
 }
 
 ::selection {
-	background: $color-primary-muted;
+	background: rgb(91 140 255 / 35%);
+	color: $photon;
 }
 
 .container {
-	width: min(100% - #{$space-md * 2}, $content-max);
+	width: min(100% - 2rem, $content-max);
 	margin-inline: auto;
+
+	@include breakpoint(md) {
+		width: min(100% - #{$space-md * 2}, $content-max);
+	}
+}
+
+.glass-surface {
+	position: relative;
+	border: 1px solid rgb(255 255 255 / 10%);
+	background: $glass-highlight, $glass-fill;
+	box-shadow: $glass-shadow;
+	backdrop-filter: $glass-blur;
+}
+
+.glass-pill {
+	border: 1px solid rgb(255 255 255 / 12%);
+	background: $glass-highlight, $glass-fill;
+	box-shadow: $glass-shadow;
+	backdrop-filter: $glass-blur;
 }
 
 .section {
-	padding-block: $space-2xl;
+	position: relative;
+	scroll-margin-top: 5.5rem;
 
-	&-eyebrow {
-		margin: 0 0 $space-sm;
-		font-size: 0.78rem;
-		font-weight: 700;
-		letter-spacing: 0.14em;
-		text-transform: uppercase;
-		color: $color-primary;
+	@include breakpoint(md) {
+		scroll-margin-top: 6.5rem;
 	}
 
 	&-title {
-		margin: 0 0 $space-md;
-		font-size: $font-size-section;
-		font-weight: 800;
+		margin: 0;
+		font-size: clamp(2rem, 4.6vw, 3.75rem);
+		font-weight: 700;
 		letter-spacing: -0.045em;
-		line-height: 1.02;
-		color: $color-secondary;
+		line-height: 1.04;
+		color: $photon;
 	}
 
 	&-lead {
 		margin: 0;
-		max-width: 40rem;
-		color: $color-fg-muted;
-		font-size: $font-size-lg;
-		line-height: 1.55;
+		max-width: 38rem;
+		color: $dust;
+		font-size: clamp(1.02rem, 1.5vw, 1.18rem);
+		font-weight: 400;
+		line-height: 1.6;
 	}
 }
 
-.m-btn {
-	position: relative;
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	gap: 0.55rem;
-	min-height: 3.4rem;
-	padding: 0.9rem 1.55rem;
-	overflow: hidden;
-	border: 1.5px solid transparent;
-	border-radius: 999px;
-	font-size: 1.02rem;
-	font-weight: 700;
-	line-height: 1;
-	text-decoration: none !important;
-	cursor: pointer;
+/* Gradient accent for key words in titles (same look as the hero's second line) */
+.text-accent {
+	color: $cerenkov-soft;
 
-	&-primary {
-		background: #1849d6;
-		color: #fff !important;
-		box-shadow: 0 16px 36px rgb(24 73 214 / 28%);
-	}
+	/* Clearly blue (brand Cerenkov hues) */
+	background: linear-gradient(
+		180deg,
+		#d6e8ff 0%,
+		$cerenkov-soft 35%,
+		$cerenkov 100%
+	);
+	background-clip: text;
+	/* stylelint-disable-next-line property-no-vendor-prefix -- Safari text clip */
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
 
-	&-ghost {
-		background: #fff;
-		border-color: #64748b;
-		color: #070b14 !important;
-		box-shadow: 0 10px 24px rgb(10 15 26 / 8%);
-	}
-
-	&-dark {
-		background: #070b14;
-		color: #fff !important;
-	}
-
-	&-soft {
-		background: #e8efff;
-		color: #1849d6 !important;
-	}
+	/* Room around the glyphs so background-clip does not cut letters at the
+	   edges (the right side of "s", descenders of "q", "y", "p"). The negative
+	   margins cancel the padding, so the layout does not move */
+	padding-inline: 0.12em;
+	margin-inline: -0.12em;
+	padding-block: 0.1em;
+	margin-block: -0.1em;
 }
 
 .reveal {
 	opacity: 0;
-	transform: translateY(28px);
+	transform: translateY(28px) scale(0.96);
+	filter: blur(6px);
+	will-change: transform, opacity, filter;
 
 	@media (prefers-reduced-motion: reduce) {
 		opacity: 1;
 		transform: none;
+		filter: none;
+		will-change: auto;
 	}
 }

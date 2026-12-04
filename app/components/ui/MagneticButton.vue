@@ -20,7 +20,7 @@ const props = withDefaults(
   }
 )
 
-const { el, onEnter } = useMagneticButton()
+const { el, onEnter, onMove, onLeave } = useMagneticButton()
 const classes = computed(() => [
   'm-btn',
   `m-btn-${props.variant}`,
@@ -38,6 +38,8 @@ const classes = computed(() => [
     :target="external ? '_blank' : undefined"
     :rel="external ? 'noopener noreferrer' : undefined"
     @mouseenter="onEnter"
+    @pointermove="onMove"
+    @pointerleave="onLeave"
   >
     <span class="m-btn-shine" aria-hidden="true" />
     <span class="m-btn-label"><slot /></span>
@@ -49,6 +51,8 @@ const classes = computed(() => [
     :type="type"
     :disabled="disabled"
     @mouseenter="onEnter"
+    @pointermove="onMove"
+    @pointerleave="onLeave"
   >
     <span class="m-btn-shine" aria-hidden="true" />
     <span class="m-btn-label"><slot /></span>
@@ -62,30 +66,32 @@ const classes = computed(() => [
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
-  min-height: 3.4rem;
-  padding: 0.9rem 1.55rem;
+  min-height: 3.25rem;
+  padding: 0.85rem 1.5rem;
   overflow: hidden;
   border: 1px solid transparent;
   border-radius: 999px;
   font-family: inherit;
-  font-size: 1.02rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
+  font-size: 0.96rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
   line-height: 1;
   text-decoration: none !important;
   cursor: pointer;
   isolation: isolate;
+  will-change: transform;
   transition:
-    background-color 0.2s ease,
-    color 0.2s ease,
-    border-color 0.2s ease,
-    box-shadow 0.2s ease;
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
 
   &-label {
     position: relative;
     z-index: 1;
     display: inline-flex;
     align-items: center;
+    gap: 0.5rem;
     line-height: 1;
   }
 
@@ -96,46 +102,54 @@ const classes = computed(() => [
     background: linear-gradient(
       110deg,
       transparent 18%,
-      rgb(255 255 255 / 35%) 48%,
+      rgb(255 255 255 / 42%) 48%,
       transparent 72%
     );
     transform: translateX(-130%);
     pointer-events: none;
   }
 
-  &-primary {
-    background: #1849d6;
-    color: #fff !important;
-    box-shadow: 0 16px 36px rgb(24 73 214 / 28%);
-
-    &:hover {
-      background: #1239b0;
-    }
-  }
-
-  &-ghost {
-    background: #fff;
-    border-color: #94a3b8;
-    color: #070b14 !important;
-    box-shadow: 0 10px 24px rgb(10 15 26 / 8%);
-
-    &:hover {
-      border-color: #1849d6;
-      color: #1849d6 !important;
-    }
-  }
-
-  &-soft {
-    background: #e8efff;
-    color: #1849d6 !important;
-  }
-
+  &-primary,
   &-dark {
-    background: #070b14;
-    color: #fff !important;
+    background: $photon;
+    border-color: $photon;
+    color: $void !important;
+    box-shadow:
+      0 0 32px rgb(255 255 255 / 18%),
+      inset 0 1px 0 #fff;
 
     &:hover {
-      background: #151b2b;
+      background: #eef3ff;
+      border-color: $cerenkov-soft;
+      box-shadow: 0 0 40px rgb(91 140 255 / 38%);
+    }
+  }
+
+  &-ghost,
+  &-soft {
+    border-color: rgb(255 255 255 / 14%);
+    background:
+      linear-gradient(
+        135deg,
+        rgb(255 255 255 / 10%) 0%,
+        rgb(255 255 255 / 2.5%) 100%
+      ),
+      rgb(12 14 22 / 48%);
+    color: $photon !important;
+    box-shadow:
+      inset 0 1px 0 0 rgb(255 255 255 / 20%),
+      0 14px 32px rgb(0 0 0 / 50%);
+    backdrop-filter: blur(20px) saturate(140%);
+
+    &:hover {
+      border-color: rgb(255 255 255 / 32%);
+      background:
+        linear-gradient(
+          135deg,
+          rgb(255 255 255 / 16%) 0%,
+          rgb(255 255 255 / 5%) 100%
+        ),
+        rgb(16 20 32 / 64%);
     }
   }
 
@@ -144,13 +158,13 @@ const classes = computed(() => [
   }
 
   &-compact {
-    min-height: 2.75rem;
-    padding: 0.65rem 1.15rem;
-    font-size: 0.95rem;
+    min-height: 2.6rem;
+    padding: 0.55rem 1.1rem;
+    font-size: 0.88rem;
   }
 
   &:disabled {
-    opacity: 0.65;
+    opacity: 0.55;
     cursor: wait;
     pointer-events: none;
   }

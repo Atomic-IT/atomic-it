@@ -20,6 +20,11 @@ export default defineNuxtConfig({
         provider: 'google',
         weights: [400, 500, 600, 700, 800],
       },
+      {
+        name: 'JetBrains Mono',
+        provider: 'google',
+        weights: [500, 700],
+      },
     ],
   },
   i18n: {
